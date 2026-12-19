@@ -8,6 +8,7 @@
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)]
 
 </div>
 
@@ -34,4 +35,4 @@ Aquí encontrarás el código, los esquemas y los materiales de cada proyecto, p
 
 - 📧 Correo: labchanrobotica@gmail.com
 - 📺 YouTube: [Lab-Chan](https://youtube.com/@labchanrobotica?si=QEER7cGCGfeXBWT7)
-- 📸 Instagram: [Lab-Chan](https://www.instagram.com/labchan_robotica?avpt=cGl4aTNqcjBhOXdr)
+- 📸 Instagram: [@labchan_robotica](https://www.instagram.com/labchan_robotica?avpt=cGl4aTNqcjBhOXdr)
