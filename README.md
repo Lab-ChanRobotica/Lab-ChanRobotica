@@ -32,5 +32,6 @@ Aquí encontrarás el código, los esquemas y los materiales de cada proyecto, p
 
 ## 📩 Contacto
 
-- 📺 YouTube: [Lab-Chan](https://youtube.com/@labchanrobotica?si=QEER7cGCGfeXBWT7)
 - 📧 Correo: labchanrobotica@gmail.com
+- 📺 YouTube: [Lab-Chan](https://youtube.com/@labchanrobotica?si=QEER7cGCGfeXBWT7)
+- 📸 Instagram: [Lab-Chan](https://www.instagram.com/labchan_robotica?avpt=cGl4aTNqcjBhOXdr)
