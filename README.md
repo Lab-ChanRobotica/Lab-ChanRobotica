@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Lab-ChanRobotica/Lab-ChanRobotica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🔧 Lab-ChanRobotica ⚡
 
-Here are some ideas to get you started:
+### Robótica y electrónica con Arduino y ESP32, paso a paso y desde cero
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
+
+</div>
+
+<br>
+
+## 👋 ¡Hola! Soy Lab-Chan
+
+Bienvenid@ a **Lab-ChanRobotica**, el repositorio oficial de mi canal de YouTube.
+Aquí encontrarás el código, los esquemas y los materiales de cada proyecto, para que puedas copiarlos, probarlos y aprender construyendo.
+
+<br>
+
+## 📚 ¿Qué vas a encontrar aquí?
+
+- 🤖 Proyectos con **Arduino** (sensores, motores, pantallas LCD, entre otros)
+- 📡 Proyectos con **ESP32** (WiFi, Bluetooth, IoT)
+- 💻 Código comentado y listo para cargar a tu placa
+- 🔌 Diagramas de conexión
+- 🧠 Conceptos de electrónica explicados sin complicaciones
+
+<br>
+
+## 📩 Contacto
+
+- 📺 YouTube: [Lab-Chan](https://youtube.com/@labchanrobotica?si=QEER7cGCGfeXBWT7)
+- 📧 Correo: labchanrobotica@gmail.com
